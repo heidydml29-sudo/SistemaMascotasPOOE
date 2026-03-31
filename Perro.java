@@ -1,6 +1,7 @@
 public class Perro extends Mascota {
 
-    public Perro(int id, String nombre, int edad) {
+
+        public Perro(int id, String nombre, int edad) {
         super(id, nombre, edad);
     }
 
