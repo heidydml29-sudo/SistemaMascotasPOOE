@@ -9,8 +9,7 @@ public class Mascota {
         this.nombre = nombre;
         this.edad = edad;
     }
-
-    // Getters y Setters
+        // Getters y Setters
     public int getId() {
         return id;
     }
@@ -35,14 +34,14 @@ public class Mascota {
         this.edad = edad;
     }
 
-    // Método mostrar info
+    // Método para mostrar info
     public void mostrarInfo() {
         System.out.println("ID: " + id);
         System.out.println("Nombre: " + nombre);
         System.out.println("Edad: " + edad);
     }
 
-    // Método hacer sonido
+    // Método para hacer sonido
     public String hacerSonido() {
         return "Sonido de mascota";
     }
