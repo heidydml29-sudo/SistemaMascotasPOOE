@@ -33,7 +33,7 @@ public class Mascota {
     public void setEdad(int edad) {
         this.edad = edad;
     }
-
+    
     // Método para mostrar info
     public void mostrarInfo() {
         System.out.println("ID: " + id);
